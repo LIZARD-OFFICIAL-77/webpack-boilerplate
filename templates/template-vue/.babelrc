@@ -1,0 +1,6 @@
+{
+  "presets": [
+    "@vue/babel-plugin-jsx",
+    "@babel/preset-env"
+  ]
+}

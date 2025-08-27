@@ -1,0 +1,16 @@
+{
+  "name": "create-webpack-boilerplate",
+  "version": "1.0.9",
+  "dependencies": {
+    "inquirer":"^12.9.4"
+  },
+  "license":"GPL-2.0-only",
+  "type": "module",
+  "bin": {
+    "create-webpack-boilerplate":"./bin/index.js"
+  },
+  "files": [
+    "./bin/**/*",
+    "./templates/**/*"
+  ]
+}
